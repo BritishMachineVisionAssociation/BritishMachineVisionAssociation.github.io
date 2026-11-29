@@ -4,19 +4,19 @@ type: One Day Meeting
 title: "Frontier Model Monitoring  (13th October 2027) "
 index: 1
 date: 2027-10-13
-meeting-title: "rontier Model Monitoring"
+meeting-title: "Frontier Model Monitoring"
 image: BMVAMeetingPlaceholderImg.png
 organisers: Ziquan Liu (Queen Mary Unviersity of London) & James Oldfield (Unviersity of Oxford)
 ---
 
 <div class="alert mt-3 alert-info" style="text-align:center;">
 <span><strong>Please register to attend on this link: &nbsp;&nbsp;
-<a class="btn btn-warning" role="button" href="https://bmva.charitysuite.com/events/jn9cbxys">Register Here to Attend</a></strong></span>
+<a class="btn btn-warning" role="button" href="https://bmva.charitysuite.com/events/x58phnmn">Register Here to Attend</a></strong></span>
 </div>
 
 <div class="alert mt-3 alert-info" style="text-align:center;">
 <span><strong>Sign up for an Expression of Interest to Present via this link: (Deadline 7th July) &nbsp;&nbsp;
-<a class="btn btn-warning" role="button" href="https://bmva.charitysuite.com/forms/sb9wzsnw">Register Here to Present</a></strong></span>
+<a class="btn btn-warning" role="button" href="https://bmva.charitysuite.com/forms/gdjyipki">Register Here to Present</a></strong></span>
 </div>
 
 <p style="text-align: center;">
@@ -36,7 +36,7 @@ Coming Soon
 
 <div class="alert mt-3 alert-info" style="text-align:center;">
 <span><strong>Sign up for an Expression of Interest to Present via this link: &nbsp;&nbsp;
-<a class="btn btn-warning" role="button" href="https://bmva.charitysuite.com/forms/sb9wzsnw">Register Here</a></strong></span>
+<a class="btn btn-warning" role="button" href="https://bmva.charitysuite.com/forms/gdjyipki">Register Here</a></strong></span>
 </div>
 
 ## Meeting Location
@@ -57,7 +57,7 @@ Including lunch and refreshments for the day
 
 <div class="alert mt-3 alert-info" style="text-align:center;">
 <span><strong>Please register via charitysuite on this link: &nbsp;&nbsp;
-<a class="btn btn-warning" role="button" href="https://bmva.charitysuite.com/events/jn9cbxys">Register Here</a></strong></span>
+<a class="btn btn-warning" role="button" href="https://bmva.charitysuite.com/events/x58phnmn">Register Here</a></strong></span>
 </div>
 
 
