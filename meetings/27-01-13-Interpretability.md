@@ -14,10 +14,12 @@ organisers: Davide Moltisanti (University of Bath), Michael Wray (University of 
 <a class="btn btn-warning" role="button" href="https://bmva.charitysuite.com/tgf2cuwj">Register Here to Attend</a></strong></span>
 </div>
 
+<!--
 <div class="alert mt-3 alert-info" style="text-align:center;">
 <span><strong>Sign up for an Expression of Interest to Present via this link:  (Deadline 26th Nov) &nbsp;&nbsp;
 <a class="btn btn-warning" role="button" href="https://bmva.charitysuite.com/forms/bolgmspa">Register Here to present</a></strong></span>
 </div>
+-->
 
 <p style="text-align: center;">
 <a class="btn btn-info" role="button" href="mailto:a.gilbert@surrey.ac.uk">Queries? contact the Meeting's Organiser Andrew Gilbert here</a></p>
@@ -30,31 +32,64 @@ organisers: Davide Moltisanti (University of Bath), Michael Wray (University of 
 
 ## Programme
 
-Note that the programme is tentative and to be confirmed.
-
 | **Start** |   | **End** |   |                                         |
 |-----------|---|---------|---|-----------------------------------------|
 | 09:00     |   | 09:15   |   | Registration/Poster Set-up              |
 | 09:15     |   | 09:20   |   | Opening Remarks                         |
-| 09:20     |   | 10:20   |   | Invited Speaker 1                       |
-| 10:20     |   | 11:40   |   | Coffee Break + Posters                  |
-| 11:40     |   | 12:40   |   | Invited Speaker 2                       |
-| 12:40     |   | 13:40   |   | Lunch + Posters                         |
-| 13:40     |   | 14:40   |   | Accepted talks                          |
-| 14:40     |   | 15:10   |   | Coffee break + Posters                  |
-| 15:10     |   | 16:10   |   | Invited Speaker 3                       |
+| 09:20     |   | 10:20   |   | Keynote: Oisin Mac Aodha                |
+| 10:20     |   | 11:00   |   | Invited talks (session 1)               |
+| 11:00     |   | 11:50   |   | Coffee break + poster (session 1)       |
+| 11:50     |   | 12:50   |   | Keynote: Elisa Ricci                    |
+| 12:50     |   | 13:40   |   | Lunch                                   |
+| 13:40     |   | 14:20   |   | Invited talks (session 2)               |
+| 14:20     |   | 15:10   |   | Coffee break + poster (session 2)       |
+| 15:10     |   | 16:10   |   | Keynote: Stephan Alaniz                 |
 | 16:10     |   | 17:00   |   | Interactive session and closing remarks |
 
 <br>
 
 ### Talks
 
-TBD
+**Session 1 (10:20-11:00)**
+
+- Kai Rawal. *Rule of Thumb: Explaining Artificial Intelligence Systems using Partial Information*.
+- Silpa Vadakkeeveetil Sreelatha. *RAIGen: Rare Attribute Identification in Text-to-Image Generative Models*.
+- Danial Safaei. *C-DFF: Concept-Level Diagnostics for Mechanism Parity in Simulation-Based Validation*.
+
+**Session 2 (13:40-14:20)**
+
+- Toktam Khatibi. *An Anatomy-Aware and Interpretable Machine Learning Framework for Quality Assurance of CT Trachea Modelling*.
+- Leon Todorov. *What Do Face Recognition Templates Encode Beyond Identity?*.
+- Zhengyu Su. *Interactive Contrastive Explanations for Expert-Driven AI Oversight*.
 
 ### Posters
 
-TBD
+**Session 1 (11:00-11:50)**
 
+- Emma Li. *Interpretable Multimodal Representations - Exploring Latent Modality Structures*.
+- Thomas Heslin. *Using SAE's to Understand Motion Dependence in Action Recognition*.
+- Paula Seidler. *SUSS: Learning Perceptual Tolerances through Probabilistic Representations for Image Optimisation*.
+- Kai Rawal. *Rule of Thumb: Explaining Artificial Intelligence Systems using Partial Information*.
+- Silpa Vadakkeeveetil Sreelatha. *RAIGen: Rare Attribute Identification in Text-to-Image Generative Models*.
+- Peixi Liu. *Towards Interpretable Temporal Modelling for Sign Language Translation*.
+- Danial Safaei. *C-DFF: Concept-Level Diagnostics for Mechanism Parity in Simulation-Based Validation*.
+- Tina Lakhani. *Stochastic Diversity Windows: Diagnosing Noise Influence in Robotic Diffusion Sampling*.
+
+**Session 2 (14:20-15:10)**
+
+- Perla Mayo. *Explainable Diagnosis of Malignancy in Lung Ultrasound*.
+- Toktam Khatibi. *An Anatomy-Aware and Interpretable Machine Learning Framework for Quality Assurance of CT Trachea Modelling*.
+- Leon Todorov. *What Do Face Recognition Templates Encode Beyond Identity?*.
+- Patrick Kaiser. *Towards Human Oversight with Conformalised Prototype Models*.
+- Zhengyu Su. *Interactive Contrastive Explanations for Expert-Driven AI Oversight*.
+- Avirup Dey. *Brush-2-Blendshape: Interpretable User-Friendly Blendshapes for Editing Avatar Expressions*.
+- Will Binning. *Playing with Style: Strategy and Horizon Conditioned Trajectory Models for Interpretable Game Play*.
+- Antonella M. A. Marsella. *Concept Decodability Across Chess Architectures: Testing Whether Human-Aligned Models Encode Concept*.
+- Bappaditya Dey. *Did the Model Invent That Edge? Verifying Information Preservation, Not Explaining Decisions*.
+
+**Important**: This is an in-person event, with **no virtual attendance** option. We kindly ask all presenters to join us at the British Computer Society on the day.
+
+<!---
 ## Call for Presentations
 
 We invite presentations from both academia and industry, bringing together researchers interested in all aspects of interpretability in computer vision and their potential future applications.
@@ -86,6 +121,8 @@ Important: This is an in-person event, with **no virtual attendance** option. We
 <span><strong>Sign up for an Expression of Interest to Present via this link: &nbsp;&nbsp;
 <a class="btn btn-warning" role="button" href="https://bmva.charitysuite.com/forms/bolgmspa">Register Here to Present</a></strong></span>
 </div>
+
+-->
 
 ## Meeting Location
 
