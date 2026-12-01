@@ -44,8 +44,10 @@ We invite contributions on all aspects of motion intelligence: how machines perc
 *  Cross-modal motion: sound, language and motion
 *  World models and motion for embodied AI and robotics
 *  Applications in health, sport, creative industries and autonomous systems
-*  Datasets, benchmarks and evaluation of motion models
+*  Datasets, benchmarks and evaluation of motion models
+
 Presentation formats
+
 *  Lightning talks: 8 minutes plus 2 minutes for questions.
 *  Posters: A1 portrait, presented during the morning and afternoon poster sessions.
 

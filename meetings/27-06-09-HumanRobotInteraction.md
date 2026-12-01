@@ -1,12 +1,12 @@
 ---
 layout: meeting
 type: One Day Meeting
-title: "Human Robot Interaction and World Models(9th June 2027) "
+title: "BMVA Symposium: From World Models to Joint Action: Human–Robot Collaboration (9th June 2027) "
 index: 1
 date: 2027-06-09
-meeting-title: "Human Robot Interaction and World Models"
+meeting-title: "BMVA Symposium: From World Models to Joint Action: Human–Robot Collaboration"
 image: BMVAMeetingPlaceholderImg.png
-organisers: Filippo Vella (Consiglio Nazionale delle Ricerche)
+organisers: Filippo Vella, Ignazio Infantino, Carmelo Mineo, Giovanni Pilato, Riccardo Rizzo (Consiglio Nazionale delle Ricerche)
 ---
 
 <div class="alert mt-3 alert-info" style="text-align:center;">
