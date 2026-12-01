@@ -5,7 +5,7 @@ title: "BMVA Symposium on Motion Intelligence (24th March 2027) "
 index: 1
 date: 2027-03-24
 meeting-title: "BMVA Symposium on Motion Intelligence"
-image: BMVAMeetingPlaceholderImg.png
+image: 27-03-24MotionIntelligence.png
 organisers: Shanxin Yuan (Queen Mary, University of London), Prof Greg Slabaugh (Queen Mary University of London), Dr Zhixiang Chen (University of Sheffield)
 ---
 
