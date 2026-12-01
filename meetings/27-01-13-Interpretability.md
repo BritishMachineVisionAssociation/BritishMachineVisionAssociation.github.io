@@ -34,29 +34,29 @@ organisers: Davide Moltisanti (University of Bath), Michael Wray (University of 
 
 | **Start** |   | **End** |   |                                         |
 |-----------|---|---------|---|-----------------------------------------|
-| 09:00     |   | 09:15   |   | Registration/Poster Set-up              |
-| 09:15     |   | 09:20   |   | Opening Remarks                         |
-| 09:20     |   | 10:20   |   | Keynote: Oisin Mac Aodha                |
-| 10:20     |   | 11:00   |   | Invited talks (session 1)               |
-| 11:00     |   | 11:50   |   | Coffee break + poster (session 1)       |
-| 11:50     |   | 12:50   |   | Keynote: Elisa Ricci                    |
-| 12:50     |   | 13:40   |   | Lunch                                   |
-| 13:40     |   | 14:20   |   | Invited talks (session 2)               |
-| 14:20     |   | 15:10   |   | Coffee break + poster (session 2)       |
-| 15:10     |   | 16:10   |   | Keynote: Stephan Alaniz                 |
+| 09:30     |   | 09:45   |   | Registration/Poster Set-up              |
+| 09:45     |   | 09:50   |   | Opening Remarks                         |
+| 09:50     |   | 10:40   |   | Keynote: Oisin Mac Aodha                |
+| 10:40     |   | 11:20   |   | Invited talks (session 1)               |
+| 11:20     |   | 12:10   |   | Coffee break + poster (session 1)       |
+| 12:10     |   | 13:00   |   | Lunch                                   |
+| 13:00     |   | 13:50   |   | Keynote: Elisa Ricci                    |
+| 13:50     |   | 14:30   |   | Invited talks (session 2)               |
+| 14:30     |   | 15:20   |   | Coffee break + poster (session 2)       |
+| 15:20     |   | 16:10   |   | Keynote: Stephan Alaniz                 |
 | 16:10     |   | 17:00   |   | Interactive session and closing remarks |
 
 <br>
 
 ### Talks
 
-**Session 1 (10:20-11:00)**
+**Session 1 (10:40-11:20)**
 
 - Kai Rawal. *Rule of Thumb: Explaining Artificial Intelligence Systems using Partial Information*.
 - Silpa Vadakkeeveetil Sreelatha. *RAIGen: Rare Attribute Identification in Text-to-Image Generative Models*.
 - Danial Safaei. *C-DFF: Concept-Level Diagnostics for Mechanism Parity in Simulation-Based Validation*.
 
-**Session 2 (13:40-14:20)**
+**Session 2 (13:50-14:30)**
 
 - Toktam Khatibi. *An Anatomy-Aware and Interpretable Machine Learning Framework for Quality Assurance of CT Trachea Modelling*.
 - Leon Todorov. *What Do Face Recognition Templates Encode Beyond Identity?*.
@@ -64,7 +64,7 @@ organisers: Davide Moltisanti (University of Bath), Michael Wray (University of 
 
 ### Posters
 
-**Session 1 (11:00-11:50)**
+**Session 1 (11:20-12:10)**
 
 - Emma Li. *Interpretable Multimodal Representations - Exploring Latent Modality Structures*.
 - Thomas Heslin. *Using SAE's to Understand Motion Dependence in Action Recognition*.
@@ -75,7 +75,7 @@ organisers: Davide Moltisanti (University of Bath), Michael Wray (University of 
 - Danial Safaei. *C-DFF: Concept-Level Diagnostics for Mechanism Parity in Simulation-Based Validation*.
 - Tina Lakhani. *Stochastic Diversity Windows: Diagnosing Noise Influence in Robotic Diffusion Sampling*.
 
-**Session 2 (14:20-15:10)**
+**Session 2 (14:30-15:20)**
 
 - Perla Mayo. *Explainable Diagnosis of Malignancy in Lung Ultrasound*.
 - Toktam Khatibi. *An Anatomy-Aware and Interpretable Machine Learning Framework for Quality Assurance of CT Trachea Modelling*.
