@@ -36,18 +36,18 @@ organisers: Shanxin Yuan (Queen Mary, University of London), Prof Greg Slabaugh 
 ## Call for Presentations
 
 We invite contributions on all aspects of motion intelligence: how machines perceive, understand, predict and generate motion, from human bodies, hands and faces to animals, robots and dynamic scenes. Presentations can be either published work (including papers recently presented at major conferences such as CVPR, ICCV, ECCV, NeurIPS or SIGGRAPH) or ongoing research. We particularly encourage PhD students and early career researchers to take part. Topics of interest include, but are not limited to:
-•  Human body, hand and face pose estimation and tracking
-•  Motion capture, 4D reconstruction and dynamic scene understanding
-•  Action recognition, video understanding and egocentric vision
-•  Motion generation, prediction and character animation
-•  Human-object and human-scene interaction
-•  Cross-modal motion: sound, language and motion
-•  World models and motion for embodied AI and robotics
-• Applications in health, sport, creative industries and autonomous systems
-• Datasets, benchmarks and evaluation of motion models
+*  Human body, hand and face pose estimation and tracking
+*  Motion capture, 4D reconstruction and dynamic scene understanding
+*  Action recognition, video understanding and egocentric vision
+*  Motion generation, prediction and character animation
+*  Human-object and human-scene interaction
+*  Cross-modal motion: sound, language and motion
+*  World models and motion for embodied AI and robotics
+*  Applications in health, sport, creative industries and autonomous systems
+*  Datasets, benchmarks and evaluation of motion models
 Presentation formats
-•  Lightning talks: 8 minutes plus 2 minutes for questions.
-•  Posters: A1 portrait, presented during the morning and afternoon poster sessions.
+*  Lightning talks: 8 minutes plus 2 minutes for questions.
+*  Posters: A1 portrait, presented during the morning and afternoon poster sessions.
 
 
 Important: This is an in-person event, with no virtual attendance option. We kindly ask all
