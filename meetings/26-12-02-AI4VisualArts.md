@@ -6,7 +6,7 @@ index: 1
 date: 2026-12-16
 meeting-title: "BMVA Symposium on AI for Visual Arts"
 image: AI4VisualArtsImg.jpg
-organisers: Dr Deblina Bhattacharjee, (University of Bath)
+organisers: Dr Deblina Bhattacharjee & Davide Moltisanti (University of Bath)
 ---
 
 <div class="alert mt-3 alert-info" style="text-align:center;">
