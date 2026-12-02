@@ -1,11 +1,11 @@
 ---
 layout: meeting
 type: One Day Meeting
-title: "Efficient AI (3rd November 2027) "
+title: "Efficient AI: from Algorithms to Systems (3rd November 2027) "
 index: 1
 date: 2027-11-03
-meeting-title: "Efficient AI"
-image: BMVAMeetingPlaceholderImg.png
+meeting-title: "Efficient AI: from Algorithms to Systems"
+image: 27-11-03-EffcientAI.png
 organisers: Guosheng Hu, Zhiqiang Que, Jiayang Li (Univesity of Bristol)
 ---
 
