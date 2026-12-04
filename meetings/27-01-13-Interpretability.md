@@ -74,6 +74,7 @@ organisers: Davide Moltisanti (University of Bath), Michael Wray (University of 
 - Peixi Liu. *Towards Interpretable Temporal Modelling for Sign Language Translation*.
 - Danial Safaei. *C-DFF: Concept-Level Diagnostics for Mechanism Parity in Simulation-Based Validation*.
 - Tina Lakhani. *Stochastic Diversity Windows: Diagnosing Noise Influence in Robotic Diffusion Sampling*.
+- Pascal Mettes. *Hyperbolic Concept Bottleneck Models*.
 
 **Session 2 (14:30-15:20)**
 
