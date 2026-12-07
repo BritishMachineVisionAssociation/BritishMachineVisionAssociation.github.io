@@ -53,7 +53,7 @@ organisers: Davide Moltisanti (University of Bath), Michael Wray (University of 
 **Session 1 (10:40-11:20)**
 
 - Kai Rawal. *Rule of Thumb: Explaining Artificial Intelligence Systems using Partial Information*.
-- Silpa Vadakkeeveetil Sreelatha. *RAIGen: Rare Attribute Identification in Text-to-Image Generative Models*.
+- Paula Seidler. *SUSS: Learning Perceptual Tolerances through Probabilistic Representations for Image Optimisation*.
 - Danial Safaei. *C-DFF: Concept-Level Diagnostics for Mechanism Parity in Simulation-Based Validation*.
 
 **Session 2 (13:50-14:30)**
@@ -70,7 +70,6 @@ organisers: Davide Moltisanti (University of Bath), Michael Wray (University of 
 - Thomas Heslin. *Using SAE's to Understand Motion Dependence in Action Recognition*.
 - Paula Seidler. *SUSS: Learning Perceptual Tolerances through Probabilistic Representations for Image Optimisation*.
 - Kai Rawal. *Rule of Thumb: Explaining Artificial Intelligence Systems using Partial Information*.
-- Silpa Vadakkeeveetil Sreelatha. *RAIGen: Rare Attribute Identification in Text-to-Image Generative Models*.
 - Peixi Liu. *Towards Interpretable Temporal Modelling for Sign Language Translation*.
 - Danial Safaei. *C-DFF: Concept-Level Diagnostics for Mechanism Parity in Simulation-Based Validation*.
 - Tina Lakhani. *Stochastic Diversity Windows: Diagnosing Noise Influence in Robotic Diffusion Sampling*.
