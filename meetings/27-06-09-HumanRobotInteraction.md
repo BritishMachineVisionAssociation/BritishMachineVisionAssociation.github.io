@@ -16,7 +16,7 @@ organisers: Filippo Vella, Ignazio Infantino, Carmelo Mineo, Giovanni Pilato, Ri
 
 <div class="alert mt-3 alert-info" style="text-align:center;">
 <span><strong>Sign up for an Expression of Interest to Present via this link: (Deadline 16th April 2027) &nbsp;&nbsp;
-<a class="btn btn-warning" role="button" href="https://bmva.charitysuite.com/forms/qgecazlp">Register Here to Present</a></strong></span>
+<a class="btn btn-warning" role="button" href="https://bmva.charitysuite.com/-/forms/0blxamyg">Register Here to Present</a></strong></span>
 </div>
 
 <p style="text-align: center;">
@@ -54,7 +54,7 @@ Our aim is to bring together researchers exploring how predictive and large mode
 
 <div class="alert mt-3 alert-info" style="text-align:center;">
 <span><strong>Sign up for an Expression of Interest to Present via this link: (Deadline 16th April 2027): &nbsp;&nbsp;
-<a class="btn btn-warning" role="button" href="https://bmva.charitysuite.com/forms/qgecazlp">Register Here</a></strong></span>
+<a class="btn btn-warning" role="button" href="https://bmva.charitysuite.com/-/forms/0blxamyg">Register Here</a></strong></span>
 </div>
 
 ## Meeting Location
