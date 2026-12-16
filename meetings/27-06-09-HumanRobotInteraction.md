@@ -5,7 +5,7 @@ title: "BMVA Symposium: From World Models to Joint Action: Human–Robot Collabo
 index: 1
 date: 2027-06-09
 meeting-title: "BMVA Symposium: From World Models to Joint Action: Human–Robot Collaboration"
-image: BMVAMeetingPlaceholderImg.png
+image: 27-06-09-HumanRobotInteraction.jpg
 organisers: Filippo Vella, Ignazio Infantino, Carmelo Mineo, Giovanni Pilato, Riccardo Rizzo (Consiglio Nazionale delle Ricerche)
 ---
 
